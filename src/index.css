@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-night: #090e16;
+  --color-panel: #101924;
+  --color-edge: #263644;
+  --color-control-edge: #6e8495;
+  --color-copy: #eaf2f6;
+  --color-muted: #a6b6c6;
+  --color-pulse: #63f4cf;
+  --color-cyan: #7ddbff;
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+  --font-display: "Arial Black", "Segoe UI", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background: var(--color-night);
+    color: var(--color-copy);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-cyan);
+    outline-offset: 4px;
+  }
+
+  ::selection {
+    color: var(--color-night);
+    background: var(--color-pulse);
+  }
+}
+
+.arcade-background {
+  background:
+    radial-gradient(ellipse at 75% 36%, #103231 0%, transparent 45%),
+    radial-gradient(ellipse at 16% 12%, #142537 0%, transparent 44%),
+    var(--color-night);
+}
+
+.board-preview {
+  background:
+    radial-gradient(ellipse at 80% 4%, #173233 0%, transparent 60%),
+    var(--color-panel);
+  box-shadow: 0 20px 65px #0005, inset 0 1px #ffffff0a;
+}
+
+.game-cell {
+  background:
+    radial-gradient(circle at center, #2a4451 1px, transparent 2px),
+    linear-gradient(145deg, #1a2a36, #14202c);
+}
+
+.target-cell {
+  background: linear-gradient(145deg, #83ffdc, #42d9b5);
+  box-shadow: 0 0 19px #55edc353, inset 0 0 0 3px #e1fff14d;
+}
+
+.play-icon {
+  width: 0;
+  height: 0;
+  border-block: 0.36rem solid transparent;
+  border-left: 0.55rem solid currentColor;
+}
